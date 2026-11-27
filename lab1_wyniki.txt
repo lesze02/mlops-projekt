@@ -1,0 +1,45 @@
+(.venv) PS C:\Users\szyme\Documents\mlops-projekt> Measure-Command { pip install numpy scikit-learn }
+
+[notice] A new release of pip is available: 25.3 -> 26.2.1
+[notice] To update, run: python.exe -m pip install --upgrade pip
+
+
+Days              : 0
+Hours             : 0
+Minutes           : 1
+Seconds           : 25
+Milliseconds      : 223
+Ticks             : 852239201
+TotalDays         : 0,00098638796412037
+TotalHours        : 0,0236733111388889
+TotalMinutes      : 1,42039866833333
+TotalSeconds      : 85,2239201
+TotalMilliseconds : 85223,9201
+
+
+
+
+PS C:\Users\szyme\Documents\mlops-projekt> Measure-Command { uv pip install -r requirements.txt }
+Resolved 7 packages in 27.72s
+Prepared 7 packages in 58.34s
+Installed 7 packages in 2.29s
+ + cloudpickle==3.1.2
+ + joblib==1.6.0
+ + narwhals==2.26.0
+ + numpy==2.5.3
+ + scikit-learn==1.9.1
+ + scipy==1.18.1
+ + threadpoolctl==3.7.0
+
+
+Days              : 0
+Hours             : 0
+Minutes           : 1
+Seconds           : 28
+Milliseconds      : 562
+Ticks             : 885626698
+TotalDays         : 0,00102503090046296
+TotalHours        : 0,0246007416111111
+TotalMinutes      : 1,47604449666667
+TotalSeconds      : 88,5626698
+TotalMilliseconds : 88562,6698

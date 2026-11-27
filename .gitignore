@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+optuna.db
+mlflow.db
+mlruns/
+mlartifacts/
+.env
+/data
+/.dvc/cache
