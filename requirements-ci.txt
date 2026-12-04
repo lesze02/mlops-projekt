@@ -1,0 +1,11 @@
+ruff==0.17.3
+pytest==9.2.0
+httpx
+fastapi
+pydantic
+numpy
+scikit-learn
+pyyaml
+mlflow
+optuna
+psycopg2-binary==2.9.10
